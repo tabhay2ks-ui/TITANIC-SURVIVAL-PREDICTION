@@ -151,7 +151,7 @@ This allows the application to apply the same preprocessing steps automatically 
 The application can be deployed using **Streamlit Community Cloud**.
 
 1. Upload the project files to GitHub.
-2. Visit https://share.streamlit.io/
+2. Visit https://titanic-survival-prediction-6.streamlit.app/
 3. Connect your GitHub account.
 4. Select your Titanic project repository.
 5. Set the main file path to `app.py`.
